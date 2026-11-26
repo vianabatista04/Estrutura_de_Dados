@@ -42,7 +42,8 @@ As atividades e implementações estão organizadas em pastas por unidades temá
 | 🟩 **Unidade 04** | Concluída | Programação Orientada a Objetos em JavaScript | `JS` |
 | 🟩 **Unidade 05** | Concluída | Fundamentos de TypeScript | `TS` |
 | 🟩 **Unidade 06** | Concluída | Estruturas de Dados Lineares  | `TS` |
-| 🟩 **Unidade 07** | Pendente | Mapas, Árvores e Grafos (`Map` / `Set`)| `TS` |
+| 🟩 **Unidade 07** | Concluída | Mapas, Árvores e Grafos (`Map` / `Set`)| `TS` |
+| 🟨 **Unidade 08** | Pendente  | Teste e Tratamento de Erros | `TS` |
 
 ---
 
